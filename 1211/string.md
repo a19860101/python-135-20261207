@@ -160,6 +160,13 @@ new_text = text.replace("Java", "Python")
 print(new_text)
 # I like Python
 ```
+#### `index()`
+
+```python
+text = "I love Python"
+print(text.index("Python"))
+# 7
+```
 
 #### `find()`
 
