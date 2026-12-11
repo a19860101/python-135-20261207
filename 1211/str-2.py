@@ -20,13 +20,18 @@ print(' hello         '.rstrip())
 print(t)
 print(t.replace('PyThon', 'JavaScript'))
 
+# find()
+# 尋找文字所在的索引值
 print(t.find('o'))
 print(t.find('z'))
 print(t.find('hello'))
 print(t.find('PyThon'))
 
+# index()
+# 尋找文字所在的索引值
 print(t.index('o'))
 print(t.index('z'))
 print(t.index('hello'))
 print(t.index('PyThon'))
+
 

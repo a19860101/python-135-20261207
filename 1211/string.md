@@ -150,6 +150,26 @@ print(text.strip())
 # hello
 ```
 
+#### `lstrip()`
+
+去除前空白
+
+```python
+text = "   hello   "
+print(text.lstrip())
+# hello   
+```
+
+#### `lstrip()`
+
+去除後空白
+
+```python
+text = "   hello   "
+print(text.rstrip())
+#    hello
+```
+
 #### `replace()`
 
 取代文字
@@ -166,6 +186,9 @@ print(new_text)
 text = "I love Python"
 print(text.index("Python"))
 # 7
+
+print(text.index('C++'))
+# 回傳Value Error
 ```
 
 #### `find()`
@@ -260,8 +283,11 @@ print(text)
 | `upper()`      | 轉大寫      | `"abc".upper()`            |
 | `lower()`      | 轉小寫      | `"ABC".lower()`            |
 | `strip()`      | 去除前後空白   | `" hi ".strip()`           |
+| `lstrip()`      | 去除前空白   | `" hi ".lstrip()`           |
+| `rstrip()`      | 去除後空白   | `" hi ".rstrip()`           |
 | `replace()`    | 取代文字     | `"hi".replace("h", "H")`   |
 | `find()`       | 找文字位置    | `"hello".find("e")`        |
+| `index()`       | 找文字位置    | `"hello".index("e")`        |
 | `count()`      | 計算出現次數   | `"banana".count("a")`      |
 | `startswith()` | 是否以某文字開頭 | `"abc".startswith("a")`    |
 | `endswith()`   | 是否以某文字結尾 | `"a.jpg".endswith(".jpg")` |
