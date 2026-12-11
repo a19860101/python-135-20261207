@@ -1,9 +1,9 @@
 while True:
     mode = input('''
 請選擇要用的功能
-台幣轉美金按1、美金轉台幣按2、台幣轉日幣3、或結束q：
+台幣轉美金按1、美金轉台幣按2、台幣轉日幣3、或結束Q：
     ''')
-    if mode == 'q':
+    if mode.upper() == 'Q':
         print('程式結束')
         break
 
