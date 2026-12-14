@@ -15,4 +15,7 @@ fruits = ['apple', 'banana', 'mango']
 # del fruits[1]
 # 清空串列
 # fruits.clear()
+
+# 修改
+fruits[2] = 'coconut'
 print(fruits)
