@@ -15,9 +15,10 @@ while True:
     if choice == '1':
         item = input('請輸入待辦事項：')
         todos.append(item)
-        print(todos)
+        print('待辦事項已新增!')
     elif choice == '2':
-        print('未完成')
+        for todo in todos:
+            print(todo)
     elif choice == '3':
         print('未完成')
     elif choice == '4':
