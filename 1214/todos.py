@@ -1,8 +1,27 @@
 todos = ['買菜','洗衣服']
 
 while True:
-    item = input('請輸入待辦事項：')
+    choice = input("""
+        === 請選擇功能 ===
+        1. 新增待辦事項
+        2. 查看
+        3. 刪除
+        4. 清空
+        5. 結束程式
+    """)
+    if choice == '5':
+        print('結束程式')
+        break
+    if choice == '1':
+        item = input('請輸入待辦事項：')
+        todos.append(item)
+        print(todos)
+    elif choice == '2':
+        print('未完成')
+    elif choice == '3':
+        print('未完成')
+    elif choice == '4':
+        print('未完成')
+    else:
+        print('請輸入正確的功能！')
 
-    todos.append(item)
-
-    print(todos)
