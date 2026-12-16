@@ -26,6 +26,10 @@ while True:
         for i,todo in enumerate(todos):
             # print(str(i+1) + '.' + todo)
             print(f'{i+1}.{todo}')
+        d = int(input('請輸入要刪除的編號:'))
+        todos.pop(d-1)
+        print('資料已刪除')
+
     elif choice == '4':
         todos.clear()
         print('待辦事項已清空!')
