@@ -23,7 +23,9 @@ while True:
             for todo in todos:
                 print(todo)
     elif choice == '3':
-        print('未完成')
+        for i,todo in enumerate(todos):
+            # print(str(i+1) + '.' + todo)
+            print(f'{i+1}.{todo}')
     elif choice == '4':
         todos.clear()
         print('待辦事項已清空!')
