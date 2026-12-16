@@ -20,15 +20,19 @@ while True:
         if len(todos) == 0:
             print('==目前沒有待辦事項==')
         else:
-            for todo in todos:
-                print(todo)
+            print('==我的待辦事項==')
+            for i,todo in enumerate(todos):
+                print(f'{i+1}.{todo}')
     elif choice == '3':
-        for i,todo in enumerate(todos):
-            # print(str(i+1) + '.' + todo)
-            print(f'{i+1}.{todo}')
-        d = int(input('請輸入要刪除的編號:'))
-        todos.pop(d-1)
-        print('資料已刪除')
+        if len(todos) == 0:
+            print('==目前沒有待辦事項==')
+        else:
+            for i,todo in enumerate(todos):
+                # print(str(i+1) + '.' + todo)
+                print(f'{i+1}.{todo}')
+            d = int(input('請輸入要刪除的編號:'))
+            todos.pop(d-1)
+            print('資料已刪除')
 
     elif choice == '4':
         todos.clear()
