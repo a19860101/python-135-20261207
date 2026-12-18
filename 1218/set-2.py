@@ -22,3 +22,10 @@ print(milktea ^ coffee)
 
 # 只喝咖啡
 # print(coffee.difference(milktea.union(water)))
+
+# 喝咖啡也喝奶茶但不喝水的人
+print((coffee & milktea) - water)
+
+# 只喝水
+print(water - (coffee | milktea))
+
