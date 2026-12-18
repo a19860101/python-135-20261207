@@ -7,6 +7,8 @@ course = {'Photoshop','Python','AutoCAD'}
 # course.add('MAYA')
 # course.remove('ABC')
 # course.discard('ABC')
-course.update(['Illustrator','Illustrator','3DsMAX'])
+# course.pop()
+# course.clear()
+# course.update(['Illustrator','Illustrator','3DsMAX'])
 
 print(course)
