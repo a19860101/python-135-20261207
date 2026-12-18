@@ -27,4 +27,10 @@ user.setdefault('skill', 'History')
 
 # 修改
 # user['name'] = 'MARY'
+
+# 清空 clear()
+# user.clear()
+
+# 計算長度len
+print(len(user))
 print(user)
