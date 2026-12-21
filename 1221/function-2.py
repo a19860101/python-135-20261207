@@ -11,3 +11,10 @@ def test(*args):
         print(arg)
 
 test('123',456,'hello','python','asdf','qwer')
+
+def test2(**users):
+    for k,v in users.items():
+        print(f'{k} : {v}')
+
+test2(name='BOB',age=30, mail='asdf@gmail.com', phone='123')
+
