@@ -47,4 +47,4 @@ def exchange(amount, rate, source):
 # result = exchange(1000, 0.21, '日幣')
 # print(result)
 
-show_menu()
+# show_menu()
