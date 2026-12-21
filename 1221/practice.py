@@ -24,4 +24,17 @@ def get_amount():
         except ValueError:
             print('請輸入正確的數字!')
 
-get_amount()
+# 取得匯率，若使用者輸入則為使用者的匯率；反之為預設匯率
+def get_rate(default_rate):
+    while True:
+        try:
+            rate = input(f'請輸入匯率(預設為{default_rate})：')
+            rate = float(rate or default_rate)
+            if rate > 0:
+                print(f'匯率{rate}')
+                return rate
+            print('匯率必須大於0')
+        except ValueError:
+            print('請輸入正確的匯率')
+
+get_rate(32)
