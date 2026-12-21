@@ -5,3 +5,9 @@ def hello(name, age):
 # hello('John', 20)
 # 關鍵字引數
 hello(age=30, name='BOB')
+
+def test(*args):
+    for arg in args:
+        print(arg)
+
+test('123',456,'hello','python','asdf','qwer')
