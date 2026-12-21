@@ -1,5 +1,5 @@
-
-# 功能:(,轉換貨幣,匯率)
+# 匯率換算小程式
+# 功能:(原始貨幣, 轉換貨幣,匯率)
 currencies = {
     '1': ('台幣', '美金', 32),
     '2': ('美金', '台幣', 32),
@@ -9,9 +9,10 @@ currencies = {
 # 顯示功能表
 def show_menu():
     print('--------匯率換算程式----------')
+
     for key, value in currencies.items():
         print(f'{key}.{value[0]}轉{value[1]}，目前匯率 {value[2]}')
-
+    print('Q.結束程式')
 
 # 取得使用者輸入金額
 def get_amount():
@@ -24,7 +25,7 @@ def get_amount():
         except ValueError:
             print('請輸入正確的數字!')
 
-# 取得匯率，若使用者輸入則為使用者的匯率；反之為預設匯率
+# 取得匯率。若使用者輸入則為使用者的匯率；反之為預設匯率
 def get_rate(default_rate):
     while True:
         try:
@@ -37,4 +38,13 @@ def get_rate(default_rate):
         except ValueError:
             print('請輸入正確的匯率')
 
-get_rate(32)
+def exchange(amount, rate, source):
+    if source == '台幣':
+        return amount / rate
+    else:
+        return amount * rate
+
+# result = exchange(1000, 0.21, '日幣')
+# print(result)
+
+show_menu()
