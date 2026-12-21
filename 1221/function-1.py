@@ -9,10 +9,11 @@
 # hello('Michael')
 # hello('Bob')
 
-# def payment(price, tax):
-#     print(price * tax)
-#
-# payment(100, 1.05)
+def payment(price, tax=1.05):
+    print(price * tax)
+
+payment(200)
+payment(200, 1.08)
 
 def calc(a,b):
     return a+b
@@ -20,3 +21,4 @@ def calc(a,b):
 q = calc(1,2)
 
 print(q)
+
