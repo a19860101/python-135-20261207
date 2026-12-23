@@ -20,3 +20,16 @@ x = 123
 print(f'{x:05d}')
 print(f'{x:010d}')
 print(f'{x:02d}')
+
+# 寬度與對齊
+s = 'python'
+print(f'|{s:20}|')
+print(f'|{s:>20}|')
+print(f'|{s:<20}|')
+print(f'|{s:^20}|')
+print(f'|{s:+^20}|')
+print(f'|{s:!<20}|')
+print(f'|{s:=>20}|')
+
+title='匯率換算小程式'
+print(f'|{title:-^30}|')
