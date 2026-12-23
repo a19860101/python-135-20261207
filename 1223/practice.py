@@ -46,25 +46,28 @@ def exchange(amount, rate, source):
     else:
         return amount * rate
 
+def main():
+    while True:
+        show_menu()
 
-while True:
-    show_menu()
+        mode = input('請選擇功能：').strip().upper()
 
-    mode = input('請選擇功能：').strip().upper()
+        if mode=='Q':
+            print('程式結束!')
+            break
 
-    if mode=='Q':
-        print('程式結束!')
-        break
+        if mode not in currencies:
+            print('沒有該項功能!')
+            continue
 
-    if mode not in currencies:
-        print('沒有該項功能!')
-        continue
+        source, target, default_rate = currencies[mode]
 
-    source, target, default_rate = currencies[mode]
+        amount = get_amount()
+        rate = get_rate(default_rate)
 
-    amount = get_amount()
-    rate = get_rate(default_rate)
+        result = exchange(amount, rate, source)
 
-    result = exchange(amount, rate, source)
+        print(f'{amount}{source} = {result}{target}')
 
-    print(f'{amount}{source} = {result}{target}')
+if __name__ == '__main__':
+    main()
