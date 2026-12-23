@@ -67,7 +67,8 @@ def main():
 
         result = exchange(amount, rate, source)
 
-        print(f'{amount}{source} = {result}{target}')
+        print(f'{amount:,}{source} = {result:,.2f}{target}')
+        print(f'{amount:,}{source} = {result}{target}')
 
 if __name__ == '__main__':
     main()
