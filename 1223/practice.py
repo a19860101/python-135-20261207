@@ -5,6 +5,8 @@ currencies = {
     '2': ('美金', '台幣', 32),
     '3': ('台幣', '日幣', 0.21),
     '4': ('日幣', '台幣', 0.21),
+    '5': ('台幣', '港幣', 4.271),
+    '6': ('港幣', '台幣', 4.271),
 }
 # 顯示功能表
 def show_menu():
@@ -57,3 +59,12 @@ while True:
     if mode not in currencies:
         print('沒有該項功能!')
         continue
+
+    source, target, default_rate = currencies[mode]
+
+    amount = get_amount()
+    rate = get_rate(default_rate)
+
+    result = exchange(amount, rate, source)
+
+    print(f'{amount}{source} = {result}{target}')
