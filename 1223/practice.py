@@ -53,3 +53,7 @@ while True:
     if mode=='Q':
         print('程式結束!')
         break
+
+    if mode not in currencies:
+        print('沒有該項功能!')
+        continue
