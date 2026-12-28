@@ -11,8 +11,8 @@ x = 1
 for i in range(num):
     lotte = random.sample(range(1,50),k=6)
     lotte.sort()
-    print(f'{x}:')
+    print(f'第{x}組:', end='')
     for n in lotte:
         print(f'{n}',end=',')
-    print('\n')
+    print()
     x += 1
