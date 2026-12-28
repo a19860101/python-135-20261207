@@ -9,6 +9,6 @@ birth = datetime.strptime(birth_txt,'%Y-%m-%d').date()
 # print(birth)
 today = date.today()
 # print(today)
-age = today - birth
+age = today.year - birth.year
 
-print(today - birth)
+print(age)
